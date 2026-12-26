@@ -11,7 +11,7 @@ import jakarta.persistence.Table;
 import lombok.Data;
 
 @Entity
-@Table(name = "produto")
+@Table(name = "produtos")
 @Data
 public class Produto {
 
