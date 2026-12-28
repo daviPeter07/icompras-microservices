@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>io.github.dp.icompras</groupId>
-	<artifactId>clientes</artifactId>
+	<artifactId>microservice-clientes</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
