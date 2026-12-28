@@ -8,7 +8,7 @@
 		<version>4.2.1</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.io.github.dp.icompras</groupId>
+	<groupId>io.github.dp.icompras</groupId>
 	<artifactId>microservice-pedidos</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>microservice-pedidos</name>

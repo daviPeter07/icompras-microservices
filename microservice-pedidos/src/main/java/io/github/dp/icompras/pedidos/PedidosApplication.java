@@ -1,4 +1,4 @@
-package com.io.github.dp.icompras.pedidos;
+package io.github.dp.icompras.pedidos;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
