@@ -35,7 +35,7 @@ public class Cliente {
   @Column(name = "email", length = 150)
   private String email;
 
-  @Column(name = "numero", length = 20)
+  @Column(name = "telefone", length = 20)
   private String telefone;
 
 }
